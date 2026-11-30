@@ -175,16 +175,6 @@ EntangleNet is currently under active development as an experimental prototype.
 
 The present focus is on establishing the hybrid model workflow, improving modularity, evaluating performance and building a reproducible experimental pipeline.
 
-## Contributors
-
-Developed as a collaborative technical project at **Sri Sairam Engineering College**.
-
-- Nivedith R
-- Buvan R
-- Jai Darshan V S
-
-**Project Guide:** Mrs. Juno Bella Gracia S V
-
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
