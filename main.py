@@ -1,6 +1,8 @@
 """
-SIH26170: 5-Seed Statistical Benchmark Loop for Zero-Leakage PennyLane QML
-+ CSV test reports + matplotlib report
+EntangleNet is a hybrid quantum-classical anomaly detection framework implemented as a test experiment in connection with SIH26170. 
+The project explores the integration of PennyLane-based quantum processing with classical machine learning using XGBoost 
+to investigate anomaly detection in critical infrastructure datasets. The implementation, experimental workflow, 
+and supporting source code are provided in this repository for testing, evaluation, and further development.
 
 Seeds: [42, 101, 2024, 777, 999]
 Evaluates:
